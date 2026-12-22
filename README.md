@@ -1,17 +1,8 @@
-# Part 10: শূন্য থেকে রোবোটিক্স (Robotics From Zero)
+# Part 10: Robotics, Mechanics & Control (Zero to Mastery)
 
-> **একদম সহজ কথায়:** রোবট কোনো জাদুর পুতুল নয়। একটি রোবটের ৩টি সহজ অংশ থাকে—**চোখ-কান (Sensors)**, **মস্তিষ্ক (Microcontroller)** এবং **হাত-পা (Motors)**। এখানে আমরা একদম শূন্য থেকে শিখব কীভাবে একটি রোবট হাঁটে, পড়ে না গিয়ে সোজা থাকে (`PID`) এবং নিজে নিজে কাজ করে।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় রোবট মেকানিক্স, গিয়ার, সেন্সর এবং `PID` কন্ট্রোল শেখার ওপেন-সোর্স কারিকুলাম।
 
-## প্রকাশিত অধ্যায়সমূহ
-1. [Lesson 01: রোবট কীভাবে কাজ করে ও ভারসাম্য রাখে (PID কন্ট্রোল)](./03-balance-and-pid/lesson-01-how-robots-work-and-pid-balance.md) | [Audio / Read-Aloud Script](./03-balance-and-pid/lesson-01-audio-script.txt)
+## লেসন তালিকা (Lessons)
 
-## এখানে ধাপে ধাপে যা শিখবে
-* `01-how-robots-move/` — চাকা, গিয়ার ও রোবটের হাত-পা কীভাবে নড়ে (সহজ Mechanics)
-* `02-sensors-robot-eyes/` — রোবট কীভাবে দেয়াল, আলো ও দূরত্ব টের পায়
-* `03-balance-and-pid/` — হাতের তালুতে লাঠি সোজা রাখার মতো রোবট কীভাবে ভারসাম্য (`PID`) রাখে
-* `04-smart-navigation/` — রোবট কীভাবে ঘরের ম্যাপ চেনে ও বাধা এড়িয়ে চলে
-
-## নেভিগেশন
-| পূর্ববর্তী | মূল সূচিপত্র | পরবর্তী |
-| :--- | :--- | :--- |
-| [Part-09-Engines-Electric-Jet-Rocket](https://github.com/MahediIslamNadim/Part-09-Engines-Electric-Jet-Rocket) | [Master Index](https://github.com/MahediIslamNadim/Part-00-Master-Index) | [Part-11-Drones-and-Aerodynamics](https://github.com/MahediIslamNadim/Part-11-Drones-and-Aerodynamics) |
+- **Lesson 01:** [রোবট কীভাবে কাজ করে এবং PID Balance-এর সহজ বিজ্ঞান](03-balance-and-pid/lesson-01-how-robots-work-and-pid-balance.md) | [অডিও স্ক্রিপ্ট](03-balance-and-pid/lesson-01-audio-script.txt)
+- **Lesson 02:** [রোবটের চাকা, গিয়ার (Torque বনাম Speed) ও সেন্সর (চোখ)](02-sensors-robot-eyes/lesson-02-robot-wheels-gears-and-sensors.md) | [অডিও স্ক্রিপ্ট](02-sensors-robot-eyes/lesson-02-audio-script.txt)
