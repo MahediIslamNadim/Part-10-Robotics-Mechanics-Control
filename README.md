@@ -1,9 +1,10 @@
 # Part 10: Robotics, Mechanics & Control (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় রোবট মেকানিক্স, সেন্সর, `PID Balance`, `Servo Motor` এবং `Kinematics` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় রোবট মেকানিক্স, সেন্সর, `PID Balance`, `Servo Motor`, `Kinematics` এবং `SLAM & LiDAR` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
 - **Lesson 01:** [রোবট কীভাবে কাজ করে ও PID Balance](03-balance-and-pid/lesson-01-how-robots-work-and-pid-balance.md) | [অডিও স্ক্রিপ্ট](03-balance-and-pid/lesson-01-audio-script.txt)
 - **Lesson 02:** [রোবটের চাকা, গিয়ার ও সেন্সর](02-sensors-robot-eyes/lesson-02-robot-wheels-gears-and-sensors.md) | [অডিও স্ক্রিপ্ট](02-sensors-robot-eyes/lesson-02-audio-script.txt)
 - **Lesson 03:** [রোবট হাত কীভাবে নড়ে? — Degrees of Freedom, Servo Motor ও Kinematics](04-kinematics-and-arms/lesson-03-robot-arms-degrees-of-freedom-and-kinematics.md) | [অডিও স্ক্রিপ্ট](04-kinematics-and-arms/lesson-03-audio-script.txt)
+- **Lesson 04:** [SLAM, LiDAR ও Path Planning — অচেনা ঘরে ঢুকে রোবট নিজেই ম্যাপ বানায় কীভাবে?](05-navigation-and-slam/lesson-04-slam-lidar-and-how-robots-build-maps.md) | [অডিও স্ক্রিপ্ট](05-navigation-and-slam/lesson-04-audio-script.txt)
