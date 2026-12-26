@@ -1,6 +1,6 @@
 # Part 10: Robotics, Mechanics & Control (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় রোবট মেকানিক্স, সেন্সর, `PID Balance`, `Servo/Stepper/DC Motors`, `Kinematics`, `SLAM & LiDAR`, `ROS`, এবং `Robot Grippers & Humanoid Balance` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় রোবট মেকানিক্স, সেন্সর, `PID Balance`, `Servo/Stepper/DC Motors`, `Kinematics`, `SLAM & LiDAR`, `ROS`, `Robot Grippers & Humanoid Balance`, এবং `Kalman Filter & Sensor Fusion` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -10,3 +10,4 @@
 - **Lesson 04:** [SLAM, LiDAR ও Path Planning — অচেনা ঘরে ঢুকে রোবট নিজেই ম্যাপ বানায় কীভাবে?](05-navigation-and-slam/lesson-04-slam-lidar-and-how-robots-build-maps.md) | [অডিও স্ক্রিপ্ট](05-navigation-and-slam/lesson-04-audio-script.txt)
 - **Lesson 05:** [DC, Stepper ও Servo Motor এবং ROS-এর সহজ ধারণা](06-actuators-and-ros-basics/lesson-05-stepper-vs-servo-vs-dc-motors-and-ros-nodes.md) | [অডিও স্ক্রিপ্ট](06-actuators-and-ros-basics/lesson-05-audio-script.txt)
 - **Lesson 06:** [রোবটের হাত (Grippers), Force Feedback ও Humanoid Walking](07-grippers-and-humanoid-balance/lesson-06-robot-grippers-end-effectors-and-humanoid-walking.md) | [অডিও স্ক্রিপ্ট](07-grippers-and-humanoid-balance/lesson-06-audio-script.txt)
+- **Lesson 07:** [Kalman Filter, Sensor Fusion ও Odometry](08-sensor-fusion-and-kalman-filter/lesson-07-kalman-filter-sensor-fusion-and-robot-odometry.md) | [অডিও স্ক্রিপ্ট](08-sensor-fusion-and-kalman-filter/lesson-07-audio-script.txt)
