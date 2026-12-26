@@ -1,6 +1,6 @@
 # Part 10: Robotics, Mechanics & Control (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় রোবট মেকানিক্স, সেন্সর, `PID Balance`, `Servo/Stepper/DC Motors`, `Kinematics`, `SLAM & LiDAR`, `ROS`, `Robot Grippers & Humanoid Balance`, `Kalman Filter & Sensor Fusion`, এবং `Finite State Machines (FSM), Behavior Trees & Swarm Robotics` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় রোবট মেকানিক্স, সেন্সর, `PID Balance`, `Servo/Stepper/DC Motors`, `Kinematics`, `SLAM & LiDAR`, `ROS`, `Robot Grippers & Humanoid Balance`, `Kalman Filter & Sensor Fusion`, `Finite State Machines (FSM), Behavior Trees & Swarm Robotics`, এবং `Robot Simulation (Gazebo, MuJoCo), URDF & Sim-to-Real Transfer` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -12,3 +12,4 @@
 - **Lesson 06:** [রোবটের হাত (Grippers), Force Feedback ও Humanoid Walking](07-grippers-and-humanoid-balance/lesson-06-robot-grippers-end-effectors-and-humanoid-walking.md) | [অডিও স্ক্রিপ্ট](07-grippers-and-humanoid-balance/lesson-06-audio-script.txt)
 - **Lesson 07:** [Kalman Filter, Sensor Fusion ও Odometry](08-sensor-fusion-and-kalman-filter/lesson-07-kalman-filter-sensor-fusion-and-robot-odometry.md) | [অডিও স্ক্রিপ্ট](08-sensor-fusion-and-kalman-filter/lesson-07-audio-script.txt)
 - **Lesson 08:** [Finite State Machines (FSM), Behavior Trees ও Swarm Robotics](09-multi-robot-swarms-and-state-machines/lesson-08-finite-state-machines-behavior-trees-and-swarm-robotics.md) | [অডিও স্ক্রিপ্ট](09-multi-robot-swarms-and-state-machines/lesson-08-audio-script.txt)
+- **Lesson 09:** [Robot Simulation (Gazebo, MuJoCo), URDF ও Sim-to-Real Transfer](10-simulation-and-sim-to-real/lesson-09-robot-simulation-gazebo-mujoco-urdf-and-sim-to-real.md) | [অডিও স্ক্রিপ্ট](10-simulation-and-sim-to-real/lesson-09-audio-script.txt)
