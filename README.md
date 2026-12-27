@@ -1,6 +1,6 @@
 # Part 10: Robotics, Mechanics & Control (Zero to Mastery)
 
-একদম শূন্য (Zero Level) থেকে সহজ বাংলায় রোবট মেকানিক্স, সেন্সর, `PID Balance`, `Servo/Stepper/DC Motors`, `Kinematics`, `SLAM & LiDAR`, `ROS`, `Robot Grippers & Humanoid Balance`, `Kalman Filter & Sensor Fusion`, `Finite State Machines (FSM), Behavior Trees & Swarm Robotics`, `Robot Simulation (Gazebo, MuJoCo), URDF & Sim-to-Real Transfer`, `Soft Robotics, Compliant Actuators, Exoskeletons & Human-Robot Safety`, এবং `Inverse Kinematics, Trajectory Planning & MPC` শেখার ওপেন-সোর্স কারিকুলাম।
+একদম শূন্য (Zero Level) থেকে সহজ বাংলায় রোবট মেকানিক্স, সেন্সর, `PID Balance`, `Servo/Stepper/DC Motors`, `Kinematics`, `SLAM & LiDAR`, `ROS`, `Robot Grippers & Humanoid Balance`, `Kalman Filter & Sensor Fusion`, `Finite State Machines (FSM), Behavior Trees & Swarm Robotics`, `Robot Simulation (Gazebo, MuJoCo), URDF & Sim-to-Real Transfer`, `Soft Robotics, Compliant Actuators, Exoskeletons & Human-Robot Safety`, `Inverse Kinematics, Trajectory Planning & MPC`, এবং `Robot Imitation Learning, Reinforcement Learning & Whole-Body Control` শেখার ওপেন-সোর্স কারিকুলাম।
 
 ## লেসন তালিকা (Lessons)
 
@@ -15,3 +15,4 @@
 - **Lesson 09:** [Robot Simulation (Gazebo, MuJoCo), URDF ও Sim-to-Real Transfer](10-simulation-and-sim-to-real/lesson-09-robot-simulation-gazebo-mujoco-urdf-and-sim-to-real.md) | [অডিও স্ক্রিপ্ট](10-simulation-and-sim-to-real/lesson-09-audio-script.txt)
 - **Lesson 10:** [Soft Robotics, Compliant Actuators, Exoskeletons ও Human-Robot Safety (Cobots)](11-soft-robotics-bionics-and-human-robot-interaction/lesson-10-soft-robotics-compliant-actuators-exoskeletons-and-hri-safety.md) | [অডিও স্ক্রিপ্ট](11-soft-robotics-bionics-and-human-robot-interaction/lesson-10-audio-script.txt)
 - **Lesson 11:** [Inverse Kinematics, Trajectory Planning ও MPC (Model Predictive Control) — রোবট কীভাবে ভবিষ্যৎ ভেবে মসৃণভাবে পথ চলে?](12-inverse-kinematics-trajectory-and-mpc/lesson-11-inverse-kinematics-trajectory-planning-and-mpc-control.md) | [অডিও স্ক্রিপ্ট](12-inverse-kinematics-trajectory-and-mpc/lesson-11-audio-script.txt)
+- **Lesson 12:** [Robot Learning, Imitation Learning ও Whole-Body Control — কোড না লিখেই হিউম্যানয়েড রোবট কীভাবে দেখে দেখে শেখে?](13-reinforcement-learning-and-imitation-for-robots/lesson-12-robot-imitation-learning-rl-and-whole-body-control.md) | [অডিও স্ক্রিপ্ট](13-reinforcement-learning-and-imitation-for-robots/lesson-12-audio-script.txt)
